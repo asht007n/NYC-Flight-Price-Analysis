@@ -3,11 +3,13 @@
 ## Overview
 Analysis of domestic flight pricing from NYC-area airports (JFK, LGA, EWR) using real government data from the U.S. Bureau of Transportation Statistics.
 
+The full write-up is in [NYC Flight Price Analysis.pdf](NYC%20Flight%20Price%20Analysis.pdf).
+
 ## Key Findings
-- LGA is $129 cheaper than JFK on average across the 10 most popular routes in 2024
-- ATL and BNA are the most popular and affordable destinations from NYC
-- Southwest (WN) is consistently the cheapest carrier across most routes
-- Q3 (July-August) offers the lowest average fares despite being peak summer travel season
+- LGA is $129 cheaper than JFK on average across the 10 most popular routes in 2024, but almost all of that gap comes from LA and San Francisco. On the other eight routes the two airports are within $35 of each other.
+- MCO, BNA and ATL are the most affordable of the popular destinations from NYC
+- Southwest (WN) is the cheapest carrier on most routes
+- Q3 (July-September) offers the lowest average fares despite being peak summer travel season
 
 ## Tools Used
 - R (data cleaning and preparation)
@@ -31,6 +33,15 @@ Analysis performed in Excel:
 - Focused analysis on top 10 most popular destinations by ticket count
 - Key comparison: JFK vs LGA pricing across identical routes
 - Identified Southwest as lowest-cost carrier across most routes
+
+## Files
+- `Travel Pricing Analysis.Rmd` - R cleaning script
+- `nyc_flights_2024.csv` - cleaned dataset (970,961 rows)
+- `NYC Travel Workbook.xlsx` - main workbook with the raw data, pivot tables and dashboard
+- `Analysis Sheet.xlsx` / `Dashboard Sheet.xlsx` - the pivot tables and dashboard on their own
+- `NYC Flight Price Analysis.pdf` - full report
+
+The four raw quarterly files (q1-q4.csv) are not included because each is over GitHub's 100MB limit. They can be downloaded from the BTS DB1B Market table for 2024.
 
 ## Dashboard Preview
 ![Dashboard Preview](dashboard_preview.png)

@@ -1,0 +1,16 @@
+# Raw BTS downloads (over GitHub's 100MB file limit)
+q1.csv
+q2.csv
+q3.csv
+q4.csv
+
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# Duplicate of README.md
+NYC Flight Price Analysis 2024.md
+
+# Office temp files
+~$*
