@@ -14,3 +14,6 @@ NYC Flight Price Analysis 2024.md
 
 # Office temp files
 ~$*
+
+# Word source for the PDF report
+*.docx
